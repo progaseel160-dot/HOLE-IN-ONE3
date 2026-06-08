@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسئلة الشائعة</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .faq-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        .faq-item {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding: 10px 0;
+        }
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        .faq-question {
+            cursor: pointer;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        .faq-answer {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-left: 3px solid #4CAF50;
+        }
+    </style>
+</head>
+<body>
+
+<h1>الأسئلة الشائعة</h1>
+
+<div class="faq-container">
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">ما هي سياسة الإرجاع؟</div>
+        <div class="faq-answer">يمكنك إرجاع المنتجات خلال 30 يومًا من تاريخ الشراء.</div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">كيف يمكنني تتبع طلبي؟</div>
+        <div class="faq-answer">ستتلقى رسالة بريد إلكتروني تحتوي على معلومات التتبع بمجرد شحن طلبك.</div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">هل يمكنني تغيير عنوان الشحن بعد الطلب؟</div>
+        <div class="faq-answer">نعم، يمكنك تغيير عنوان الشحن إذا لم يتم شحن الطلب بعد.</div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">ما طرق الدفع المقبولة؟</div>
+        <div class="faq-answer">نقبل بطاقات الائتمان,  الدفع الالكتروني .</div>
+    </div>
+</div>
+</div>
+<div class="faq-item">
+    <div class="faq-question" onclick="toggleAnswer(this)">هل يوجد لديكم تأجير سيارات مجاني؟   </div>
+    <div class="faq-answer"> نعم يتوفر وجود تأجير سيارات مجانية لتسهيل التنقل للمستخدمين .</div>
+</div>
+</div>
+</div>
+<div class="faq-item">
+    <div class="faq-question" onclick="toggleAnswer(this)">   اين موقعكم؟   </div>
+    <div class="faq-answer">يتوفر وجود خريطة الموقع في صفحة احجز الان.</div>
+</div>
+</div>
+</div>
+<div class="faq-item">
+    <div class="faq-question" onclick="toggleAnswer(this)">   هل دائمًا يتواجد عروض على الفنادق والمطاعم؟    </div>
+    <div class="faq-answer">       نعم يتوفر وجود خصومات ولكن ايام قليلة تابعوا صفحتنا على الفيس بوك والانستقرام ليتم الوصول لكم جميع العروض التي يتم نشرها.</div>
+</div>
+</div>
+
+<script>
+    function toggleAnswer(element) {
+        const answer = element.nextElementSibling;
+        if (answer.style.display === "block") {
+            answer.style.display = "none";
+        } else {
+            answer.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>

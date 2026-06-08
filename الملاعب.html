@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع الجولف - الملاعب</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-size: 16px; /* الحجم الافتراضي للخط */
+            transition: font-size 0.3s; /* تأثير الانتقال عند تغيير الحجم */
+        }
+        .controls {
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="LOGO HOLE IN ONE.png" alt="شعار الموقع">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="الفنادق.html">الفنادق</a></li>
+                <li><a href="المنتجعات.html">المنتجعات</a></li>
+                <li><a href="المطاعم .html">المطاعم</a></li> 
+                <li><a href="الملاعب.html">الملاعب</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+                <li><a href="النوادي.html">النوادي</a></li>
+                <li><a href="احجز الان.html">احجز الان</a></li>
+                <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="controls">
+        <button onclick="changeFontSize(1)">تكبير الخط</button>
+        <button onclick="changeFontSize(-1)">تصغير الخط</button>
+    </div>
+
+    <section class="golf-courses">
+        <h2>ملاعب الجولف</h2>
+        <p>استمتع بتجربة لعب رائعة في أفضل ملاعب الجولف.</p>
+
+        <div class="course">
+            <img src="جولف 1.png" alt="ملعب جولف 1">
+            <h3>ملعب الجولف الملكي</h3>
+            <p>يعتبر ملعب الجولف الملكي واحدًا من أفضل الملاعب في المنطقة، ويتميز بتصميمه الفريد وإطلالاته الخلابة.</p>
+            <h4>المميزات:</h4>
+            <ul>
+                <li>18 حفرة مع مناظر طبيعية رائعة</li>
+                <li>مرافق تدريب متكاملة</li>
+                <li>ملاعب مخصصة للمبتدئين والمحترفين</li>
+            </ul>
+        </div>
+
+        <div class="course">
+            <img src="جولف 2.png" alt="ملعب جولف 2">
+            <h3>ملعب الجولف الأخضر</h3>
+            <p>ملعب الجولف الأخضر هو ملعب صديق للبيئة يقدم تجربة لعب مميزة مع التركيز على الاستدامة.</p>
+            <h4>المميزات:</h4>
+            <ul>
+                <li>تصميم يراعي البيئة</li>
+                <li>مرافق ممتازة للاعبين</li>
+                <li>فعاليات دورية للترويج للجولف المستدام</li>
+            </ul>
+        </div>
+
+        <div class="course">
+            <img src="جولف 3.png" alt="ملعب جولف 3">
+            <h3>ملعب الجولف البحري</h3>
+            <img src="جولف 4.png" alt="ملعب جولف 4">
+            <p>يتميز ملعب الجولف البحري بإطلالاته على المحيط، مما يجعله وجهة مثالية لعشاق الجولف.</p>
+            <h4>المميزات:</h4>
+            <ul>
+                <li>تصميم فريد يتناسب مع طبيعة المنطقة البحرية</li>
+                <li>مرافق ترفيهية رائعة</li>
+                <li>دروس تعليمية مخصصة للمبتدئين</li>
+            </ul>
+        </div>
+        <div class="video-container">
+            <h3>فيديو توضيحي عن ملاعب الجولف</h3>
+            <video controls>
+                <source src="الفيديو.mp4" type="video/mp4">
+            </video>
+        
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2025 موقع HOLE IN ONE. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        function changeFontSize(delta) {
+            const body = document.body;
+            const currentSize = parseFloat(window.getComputedStyle(body).fontSize);
+            body.style.fontSize = (currentSize + delta) + 'px';
+        }
+    </script>
+</body>
+</html>

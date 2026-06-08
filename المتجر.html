@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع الجولف - المتجر</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .store {
+            text-align: right;
+        }
+
+        .products-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .product {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px;
+            text-align: right; /* Align text to the right */
+            width: 180px; /* Fixed width for each product */
+            position: relative; /* Position for zoom effect */
+            overflow: hidden; /* Ensure overflow is hidden */
+        }
+
+        .product img {
+            width: 100%; /* Set a fixed width for images */
+            height: 120px; /* Set a fixed height for images */
+            object-fit: cover; /* Ensure images cover the area without distortion */
+            border-radius: 8px;
+            transition: transform 0.3s ease; /* Smooth transition for zoom */
+        }
+
+        .product:hover img {
+            transform: scale(1.1); /* Zoom in on hover */
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #45a049; /* Darker green on hover */
+        }
+
+        .language-selection, .currency-selection, .font-controls {
+            margin: 10px 0;
+            text-align: right; /* Align text to the right */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="LOGO HOLE IN ONE.png" alt="شعار الموقع">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="الفنادق.html">الفنادق</a></li>
+                <li><a href="المنتجعات.html">المنتجعات</a></li>
+                <li><a href="المطاعم .html">المطاعم</a></li> 
+                <li><a href="الملاعب.html">الملاعب</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+                <li><a href="النوادي.html">النوادي</a></li>
+                <li><a href="احجز الان.html">احجز الان</a></li>
+                <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+            </ul>
+        </nav>
+    
+        <div class="font-controls">
+            <button onclick="changeFontSize(1)">تكبير الخط</button>
+            <button onclick="changeFontSize(-1)">تصغير الخط</button>
+        </div>
+    </header>
+
+    <section class="store">
+        <h2>المتجر</h2>
+        <p>استكشف مستلزمات رياضة الجولف التي تحتاجها لتحسين أدائك في الملعب.</p>
+        
+        <div class="products-grid">
+            <div class="product">
+                <img src="عصا جولف 3.png" alt="عصا جولف">
+                <h3>عصا جولف</h3>
+                <p>عصا جولف عالية الجودة لتحسين دقتك.</p>
+                <p>السعر: <span id="price1">80</span> <span id="currency1">JD</span></p>
+                <a href="الشراء.html" class="cta-button"> شراء </a>
+                <div class="currency-selection">
+                    <label for="currency-select1">اختر العملة:</label>
+                    <select id="currency-select1" onchange="changeCurrency(1)">
+                        <option value="jod">دينار أردني (JD)</option>
+                        <option value="usd">دولار أمريكي (USD)</option>
+                        <option value="eur">يورو (EUR)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="كراتتت الجولف.png" alt="كرة جولف">
+                <h3>كرة جولف</h3>
+                <p>كرات جولف مصممة للأداء العالي.</p>
+                <p>السعر: <span id="price2">40</span> <span id="currency2">JD</span></p>
+                <a href="الشراء.html" class="cta-button"> شراء </a>
+                <div class="currency-selection">
+                    <label for="currency-select2">اختر العملة:</label>
+                    <select id="currency-select2" onchange="changeCurrency(2)">
+                        <option value="jod">دينار أردني (JD)</option>
+                        <option value="usd">دولار أمريكي (USD)</option>
+                        <option value="eur">يورو (EUR)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="جولف 22.png" alt="حقيبة جولف">
+                <h3>حقيبة جولف</h3>
+                <p>حقيبة جولف مريحة وسهلة الحمل.</p>
+                <p>السعر: <span id="price3">150</span> <span id="currency3">JD</span></p>
+                <a href="الشراء.html" class="cta-button"> شراء </a>
+                <div class="currency-selection">
+                    <label for="currency-select3">اختر العملة:</label>
+                    <select id="currency-select3" onchange="changeCurrency(3)">
+                        <option value="jod">دينار أردني (JD)</option>
+                        <option value="usd">دولار أمريكي (USD)</option>
+                        <option value="eur">يورو (EUR)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="احذية الجولف.png" alt="أحذية جولف">
+                <h3>أحذية جولف</h3>
+                <p>أحذية جولف توفر الراحة والثبات أثناء اللعب.</p>
+                <p>السعر: <span id="price4">25</span> <span id="currency4">JD</span></p>
+                <a href="الشراء.html" class="cta-button"> شراء </a>
+                <div class="currency-selection">
+                    <label for="currency-select4">اختر العملة:</label>
+                    <select id="currency-select4" onchange="changeCurrency(4)">
+                        <option value="jod">دينار أردني (JD)</option>
+                        <option value="usd">دولار أمريكي (USD)</option>
+                        <option value="eur">يورو (EUR)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 موقع HOLE IN ONE. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        function changeLanguage() {
+            const lang = document.getElementById('lang-select').value;
+            // هنا يجب إضافة منطق لتغيير محتوى الصفحة وفقًا للغة المختارة
+            alert(`اللغة تم تغييرها إلى: ${lang}`);
+        }
+
+        function changeCurrency(productId) {
+            const currencySelect = document.getElementById(`currency-select${productId}`);
+            const currency = currencySelect.value;
+            const price = document.getElementById(`price${productId}`).innerText;
+
+            // تحديث العملة المعروضة
+            document.getElementById(`currency${productId}`).innerText = currency;
+
+            // هنا يمكنك إضافة منطق لتغيير السعر بناءً على العملة المختارة
+            alert(`تم تغيير العملة إلى: ${currency}`);
+        }
+
+        function changeFontSize(direction) {
+            const elements = document.querySelectorAll('body, h1, h2, h3, p, a'); // تحديد العناصر المراد تغيير حجم خطها
+            let currentFontSize = parseFloat(window.getComputedStyle(document.body).fontSize);
+            if (direction === 1) {
+                elements.forEach(element => {
+                    element.style.fontSize = (currentFontSize + 1) + 'px'; // تكبير الخط
+                });
+            } else if (direction === -1 && currentFontSize > 12) {
+                elements.forEach(element => {
+                    element.style.fontSize = (currentFontSize - 1) + 'px'; // تصغير الخط
+                });
+            }
+        }
+    </script>
+</body>
+</html>

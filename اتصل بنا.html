@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+            font-size: 16px; /* الحجم الافتراضي للنص */
+            transition: font-size 0.3s; /* تأثير سلس عند تغيير حجم الخط */
+        }
+
+        header {
+            background-color: #fff;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #4CAF50;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: #f0f0f0;
+        }
+
+        section.contact {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+
+        p {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #3e8e41;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px 0;
+            background-color: #fff;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .font-control {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .font-control button {
+            padding: 10px;
+            margin: 0 5px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .font-control button:hover {
+            background-color: #3e8e41;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="LOGO HOLE IN ONE.png" alt="شعار الموقع">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="الفنادق.html">الفنادق</a></li>
+                <li><a href="المنتجعات.html">المنتجعات</a></li>
+                <li><a href="المطاعم .html">المطاعم</a></li> 
+                <li><a href="الملاعب.html">الملاعب</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+                <li><a href="النوادي.html">النوادي</a></li>
+                <li><a href="احجز الان.html">احجز الان</a></li>
+                <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="font-control">
+        <button onclick="changeFontSize(1)">تكبير</button>
+        <button onclick="changeFontSize(-1)">تصغير</button>
+    </div>
+
+    <section class="contact">
+        <h2>اتصل بنا</h2>
+        <p>إذا كان لديك أي أسئلة أو استفسارات، يرجى الاتصال بنا.</p>
+        <form>
+            <label for="name">الاسم:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">البريد الإلكتروني:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">الرسالة:</label>
+            <textarea id="message" name="message" rows="4" cols="50" required></textarea>
+
+            <input type="submit" value="إرسال">
+        </form>
+    </section>
+  <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .social-buttons {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .social-button {
+            display: inline-block;
+            background-color: #3b5998; /* لون فيسبوك */
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        .social-button.instagram {
+            background-color: #e4405f; /* لون إنستغرام */
+        }
+        .social-button:hover {
+            background-color: #2d4373; /* لون عند المرور على زر فيسبوك */
+        }
+        .social-button.instagram:hover {
+            background-color: #c13584; /* لون عند المرور على زر إنستغرام */
+        }
+        p {
+            margin: 10px 0;
+        }
+        a {
+            color: #007bff;
+            text-decoration: underline;
+        }
+        a:hover {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html lang="ar">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>تسجيل الدخول</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f4f4f4;
+                padding: 20px;
+            }
+            .social-buttons {
+                text-align: center;
+                margin: 20px 0;
+            }
+            .social-button {
+                display: inline-block;
+                background-color: #3b5998; /* لون فيسبوك */
+                color: white;
+                padding: 10px 20px;
+                border-radius: 5px;
+                margin: 5px;
+                text-decoration: none;
+                transition: background-color 0.3s;
+            }
+            .social-button.instagram {
+                background-color: #e4405f; /* لون إنستغرام */
+            }
+            .social-button:hover {
+                background-color: #2d4373; /* لون عند المرور على زر فيسبوك */
+            }
+            .social-button.instagram:hover {
+                background-color: #c13584; /* لون عند المرور على زر إنستغرام */
+            }
+            p {
+                margin: 10px 0;
+            }
+            a {
+                color: #007bff;
+                text-decoration: underline;
+            }
+            a:hover {
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .social-buttons {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .social-button {
+            display: inline-block;
+            background-color: #3b5998; /* لون فيسبوك */
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        .social-button.instagram {
+            background-color: #e4405f; /* لون إنستغرام */
+        }
+        .social-button:hover {
+            background-color: #2d4373; /* لون عند المرور على زر فيسبوك */
+        }
+        .social-button.instagram:hover {
+            background-color: #c13584; /* لون عند المرور على زر إنستغرام */
+        }
+        .link-button {
+            display: inline-block;
+            background-color: #007bff; /* لون زر الروابط */
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        .link-button:hover {
+            background-color: #0056b3; /* لون عند المرور على زر الروابط */
+        }
+    </style>
+</head>
+<body>
+
+<div class="social-buttons">
+
+    <br>
+    <a href="https://www.instagram.com/holeinone.14?igsh=bnZ5MnMwN25laWxn" class="link-button" target="_blank">زيارة صفحتنا على إنستغرام</a>
+    <a href="https://www.facebook.com/share/15k1vkWysD/" class="link-button" target="_blank">زيارة صفحتنا على فيسبوك</a>
+</div>
+
+</body>
+</html>
+    
+    </body>
+    </html>
+
+</body>
+</html>
+
+
+
+    <footer>
+        <p>&copy; 2025 موقع HOLE IN ONE. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        let currentFontSize = 16; // الحجم الافتراضي للنص
+
+        function changeFontSize(change) {
+            currentFontSize += change; // تغيير حجم الخط
+            document.body.style.fontSize = currentFontSize + 'px'; // تطبيق الحجم الجديد
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع جولف - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-size: 16px;
+            line-height: 1.6;
+            transition: font-size 0.3s;
+        }
+        .search {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .search form {
+            display: inline-flex;
+            align-items: center;
+            border: 2px solid #4CAF50;
+            border-radius: 25px;
+            padding: 5px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        .search input[type="text"] {
+            border: none;
+            outline: none;
+            padding: 10px;
+            border-radius: 25px 0 0 25px;
+            width: 300px;
+            margin-right: 5px;
+        }
+        .search button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 0 25px 25px 0;
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .search button:hover {
+            background-color: #45a049;
+        }
+        .lang-selection, .font-controls {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .product img, .article img {
+            width: 200px; /* أو الحجم الذي تريده */
+            height: 150px; /* تأكد من أن الطول يتناسب مع العرض */
+            object-fit: cover; /* لتجنب تشويه الصورة */
+            transition: transform 0.3s;
+        }
+        .product:hover img {
+            transform: scale(1.1);
+        }
+        .logo img {
+            transition: transform 0.3s;
+        }
+        .logo:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="Screenshot 2025-08-22 144258.png" alt="شعار الموقع">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="احجز الان.html">احجز الان</a></li>
+                <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="lang-selection">
+        <label for="language-select">اختر اللغة:</label>
+        <select id="language-select" onchange="changeLanguage()">
+            <option value="ar">العربية</option>
+            <option value="en">English</option>
+        </select>
+    </section>
+
+    <section class="font-controls">
+        <button onclick="changeFontSize(1)">تكبير الخط</button>
+        <button onclick="changeFontSize(-1)">تصغير الخط</button>
+    </section>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>استمتع بتجربة جولف لا تنسى</h2>
+            <p>اكتشف أفضل الفنادق والمنتجعات والمطاعم حول ملاعب الجولف.</p>
+            <a href="تعرف على المزيد.html" class="cta-button">تعرف على المزيد</a>
+        </div>
+        <div class="hero-image">
+            <!-- يمكنك إضافة صورة هنا -->
+        </div>
+    </section>
+
+    <section class="search">
+        <form onsubmit="return handleSearch(event);">
+            <input type="text" id="searchQuery" placeholder="ابحث عن خدماتنا..." required>
+            <button type="submit">بحث</button>
+        </form>
+    </section>
+
+    <section class="featured-products">
+        <h2>خدماتنا المميزة</h2>
+        <div class="products-grid">
+            <div class="product" data-name="الخدمة">
+                <img src="مساعدة الجولف.png" alt="خدمةمساعدة على حمل ادوات الجولف">
+                <h3>خدمةمساعدة على حمل ادوات الجولف</h3>
+                <p>  تهدف هذه الخدمة إلى جعل تجربة الجولف أسهل وأكثر استمتاعًا للاعبين</p>
+            </div>
+            <div class="product" data-name="المنتجعات">
+                <img src="الحجز.png" alt="الحجز">
+                <h3>خدمة المساعدة في الحجز</h3>
+                <p>اجعل تجربتك في حجز الفنادق مريحة وخالية من المتاعب. اتصل بنا اليوم وابدأ مغامرتك بأفضل الخيارات</p>
+            </div>
+            <div class="product" data-name="المطاعم">
+                <img src="غسيل.png" alt="مطعم">
+                <h3>خدمة غسيل الملابس في الفنادق</h3>
+                <p>اجعل رحلتك أكثر راحة مع خدمتنا المتميزة في غسيل الملابس.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="articles">
+        <h2>أحدث المقالات</h2>
+        <div class="articles-grid">
+            <div class="article" data-name="أفضل ملاعب الجولف في العالم">
+                <img src="المقالة الاولى.png" alt="مقالة 1">
+                <h3>أفضل ملاعب الجولف</h3>
+                <p>تعرف على أفضل ملاعب الجولف التي يمكنك زيارتها.</p>
+                <a href="الملاعب.html">تفاصيل أفضل ملاعب الجولف</a>
+            </div>
+            <div class="article" data-name="نصائح لتحسين مهاراتك في الجولف">
+                <img src="المقالة 1.png" alt="مقالة 2">
+                <h3>نصائح لتحسين مهاراتك في الجولف</h3>
+                <p>استراتيجيات ونصائح لتحسين لعبتك.</p>
+                <a href="المقالات.html">نصائح للجولف</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 موقع HOLE IN ONE. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        window.onload = function() {
+            alert("مرحبًا بك في موقع HOLE IN ONE! استمتع بالتصفح.");
+            addHoverEffects();
+        };
+
+        function addHoverEffects() {
+            const products = document.querySelectorAll('.product');
+            products.forEach(product => {
+                product.addEventListener('mouseenter', function() {
+                    product.style.transform = 'scale(1.05)';
+                    product.style.transition = 'transform 0.3s';
+                });
+                product.addEventListener('mouseleave', function() {
+                    product.style.transform = 'scale(1)';
+                });
+            });
+        }
+
+        function handleSearch(event) {
+            event.preventDefault();
+            const query = document.getElementById('searchQuery').value.toLowerCase();
+
+            const pages = {
+                'الفنادق': 'الفنادق.html',
+                'المنتجعات': 'المنتجعات.html',
+                'المطاعم': 'المطاعم.html',
+                'الملاعب': 'الملاعب.html',
+                'اتصل بنا': 'اتصل بنا.html',
+                'المتجر': 'المتجر.html',
+                'الحزم والعروض': 'الحزم والعروض.html',
+                'النوادي': 'النوادي.html',
+                'أفضل ملاعب الجولف': 'الملاعب.html',
+                'نصائح للجولف': 'المقالات.html'
+            };
+
+            if (pages[query]) {
+                window.location.href = pages[query];
+            } else {
+                alert('لا يوجد نتيجة تطابق بحثك.');
+            }
+        }
+
+        function changeLanguage() {
+            const language = document.getElementById('language-select').value;
+            translatePage(language);
+        }
+
+        function translatePage(language) {
+            const textElements = document.querySelectorAll('h1, h2, h3, p, a, #nav-links li a');
+            const textMap = {
+                'en': {
+                    'موقع جولف - الصفحة الرئيسية': 'Golf Site - Home Page',
+                    'HOLE IN ONE': 'HOLE IN ONE',
+                    'اختر اللغة:': 'Choose Language:',
+                    'العربية': 'Arabic',
+                    'English': 'English',
+                    'تكبير الخط': 'Increase Font Size',
+                    'تصغير الخط': 'Decrease Font Size',
+                    'استمتع بتجربة جولف لا تنسى': 'Enjoy an Unforgettable Golf Experience',
+                    'اكتشف أفضل الفنادق والمنتجعات والمطاعم حول ملاعب الجولف.': 'Discover the best hotels, resorts, and restaurants around golf courses.',
+                    'تعرف على المزيد': 'Learn More',
+                    'بحث': 'Search',
+                    'خدماتنا المميزة': 'Our Featured Services',
+                    'الفندق': 'Hotel',
+                    'أفضل ملاعب الجولف': 'Best Golf Courses',
+                    'نصائح لتحسين مهاراتك في الجولف': 'Tips to Improve Your Golf Skills',
+                    'استمتع بإقامة مريحة في أفضل الفنادق.': 'Enjoy a comfortable stay at the best hotels.',
+                    'استرخ في أروع المنتجعات.': 'Relax at the most amazing resorts.',
+                    'تذوق أشهى الأطباق في أفضل المطاعم.': 'Taste the most delicious dishes at the best restaurants.',
+                    'أحدث المقالات': 'Latest Articles',
+                    'تعرف على أفضل الملاعب التي يمكنك زيارتها.': 'Learn about the best courses you can visit.',
+                    'استراتيجيات ونصائح لتحسين لعبتك.': 'Strategies and tips to improve your game.',
+                    'جميع الحقوق محفوظة.': 'All rights reserved.',
+                    'الصفحة الرئيسية': 'Home',
+                    'الفنادق': 'Hotels',
+                    'المنتجعات': 'Resorts',
+                    'المطاعم': 'Restaurants',
+                    'الملاعب': 'Courses',
+                    'اتصل بنا': 'Contact Us',
+                    'المتجر': 'Store',
+                    'الحزم والعروض': 'Packages & Offers',
+                    'النوادي': 'Clubs',
+                    'احجز الان': 'Book Now',
+                    'تفاصيل': 'Details',
+                    'نصائح للجولف': 'Golf Tips'
+                },
+                'ar': {
+                    'Golf Site - Home Page': 'موقع جولف - الصفحة الرئيسية',
+                    'HOLE IN ONE': 'HOLE IN ONE',
+                    'Choose Language:': 'اختر اللغة:',
+                    'Arabic': 'العربية',
+                    'English': 'English',
+                    'Increase Font Size': 'تكبير الخط',
+                    'Decrease Font Size': 'تصغير الخط',
+                    'Enjoy an Unforgettable Golf Experience': 'استمتع بتجربة جولف لا تنسى',
+                    'Discover the best hotels, resorts, and restaurants around golf courses.': 'اكتشف أفضل الفنادق والمنتجعات والمطاعم حول ملاعب الجولف.',
+                    'Learn More': 'تعرف على المزيد',
+                    'Search': 'بحث',
+                    'Our Featured Services': 'خدماتنا المميزة',
+                    'Hotel': 'الفندق',
+                    'Best Golf Courses': 'أفضل ملاعب الجولف',
+                    'Tips to Improve Your Golf Skills': 'نصائح لتحسين مهاراتك في الجولف',
+                    'Enjoy a comfortable stay at the best hotels.': 'استمتع بإقامة مريحة في أفضل الفنادق.',
+                    'Relax at the most amazing resorts.': 'استرخ في أروع المنتجعات.',
+                    'Taste the most delicious dishes at the best restaurants.': 'تذوق أشهى الأطباق في أفضل المطاعم.',
+                    'Latest Articles': 'أحدث المقالات',
+                    'Learn about the best courses you can visit.': 'تعرف على أفضل الملاعب التي يمكنك زيارتها.',
+                    'Strategies and tips to improve your game.': 'استراتيجيات ونصائح لتحسين لعبتك.',
+                    'All rights reserved.': 'جميع الحقوق محفوظة.',
+                    'Home': 'الصفحة الرئيسية',
+                    'Hotels': 'الفنادق',
+                    'Resorts': 'المنتجعات',
+                    'Restaurants': 'المطاعم',
+                    'Courses': 'الملاعب',
+                    'Contact Us': 'اتصل بنا',
+                    'Store': 'المتجر',
+                    'Packages & Offers': 'الحزم والعروض',
+                    'Clubs': 'النوادي',
+                    'Book Now': 'احجز الان',
+                    'Details': 'تفاصيل',
+                    'نصائح للجولف': 'Golf Tips'
+                }
+            };
+
+            textElements.forEach(element => {
+                const originalText = element.innerText;
+                if (textMap[language] && textMap[language][originalText]) {
+                    element.innerText = textMap[language][originalText];
+                }
+            });
+        }
+
+        function changeFontSize(direction) {
+            const elements = document.querySelectorAll('body, h1, h2, h3, p, a');
+            let currentFontSize = parseFloat(window.getComputedStyle(document.body).fontSize);
+            if (direction === 1) {
+                elements.forEach(element => {
+                    element.style.fontSize = (currentFontSize + 1) + 'px';
+                });
+            } else if (direction === -1 && currentFontSize > 12) {
+                elements.forEach(element => {
+                    element.style.fontSize = (currentFontSize - 1) + 'px';
+                });
+            }
+        }
+    </script>
+
+</body>
+</html>

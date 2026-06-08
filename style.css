@@ -1,0 +1,434 @@
+/* استيراد خطوط جوجل (اختياري) */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 16px; /* حجم الخط الأساسي */
+    line-height: 1.6; /* ارتفاع السطر */
+    transition: font-size 0.3s; /* تأثير انتقال حجم الخط */
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    direction: rtl; /* اتجاه النص من اليمين إلى اليسار */
+}
+body {
+    font-size: 16px;
+    line-height: 1.6;
+    transition: font-size 0.3s;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #f8f8f8;
+    padding: 10px 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+#nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+#nav-links li {
+    margin: 0 15px;
+}
+
+#nav-links a {
+    text-decoration: none;
+    color: #333;
+}
+
+.hero {
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-text {
+    margin-bottom: 20px;
+}
+
+.search {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.search form {
+    display: inline-flex;
+    align-items: center;
+    border: 2px solid #4CAF50;
+    border-radius: 25px;
+    padding: 5px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.search input[type="text"] {
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 25px 0 0 25px;
+    width: 300px;
+    margin-right: 5px;
+}
+
+.search button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 0 25px 25px 0;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search button:hover {
+    background-color: #45a049;
+}
+
+.lang-selection, .font-controls {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.featured-products, .articles {
+    padding: 20px;
+}
+
+.products-grid, .articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product, .article {
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product:hover, .article:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8f8f8;
+}
+
+@media (max-width: 600px) {
+    .search input[type="text"] {
+        width: 200px;
+    }
+    .logo img {
+        height: 40px;
+    }
+}
+
+/* الروابط والأزرار */
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+a:hover {
+    color: #4CAF50; /* تغيير لون الروابط عند التمرير */
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #3e8e41;
+}
+
+/* الصور */
+img {
+    max-width: 100%; /* تعديل العرض ليكون متجاوبًا */
+    height: auto; /* الحفاظ على نسبة العرض إلى الارتفاع */
+    border-radius: 5px; /* زوايا مستديرة للصور بشكل افتراضي */
+}
+
+/* العناوين والفقرات */
+h1, h2, h3 {
+    color: #4CAF50; /* لون مميز للعناوين الرئيسية */
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    color: #000; /* لون الشرح بالأسود */
+}
+
+/* الهيدر (Header) */
+header {
+    background-color: #fff;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 100px;
+    margin-right: 10px;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #4CAF50; /* لون مميز لاسم الموقع */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease; /* إضافة انتقال اللون */
+}
+
+nav ul li a:hover,
+nav ul li a.active { /* إضافة حالة "active" لتسليط الضوء على الصفحة الحالية */
+    background-color: #f0f0f0;
+    color: #4CAF50;
+}
+
+/* القسم الرئيسي (Hero Section) - الصفحة الرئيسية */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #e9f4ea; /* خلفية فاتحة */
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: right;
+}
+
+/* قسم المنتجات المميزة (Featured Products) - الصفحة الرئيسية */
+.featured-products {
+    padding: 2rem;
+    text-align: center;
+    background-color: #fff;
+    margin-bottom: 2rem;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 5px;
+    transition: box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.product:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+    margin-bottom: 1rem;
+}
+
+/* قسم المقالات (Articles) - الصفحة الرئيسية/المقالات */
+.articles, .articles-grid {
+    padding: 2rem;
+    text-align: center;
+}
+
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.article {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 5px;
+    transition: box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.article:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.article img {
+    margin-bottom: 1rem;
+}
+
+/* صفحة حول الزراعة (About) */
+.about-us {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.about-us ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+/* صفحة المنتجات (Products) */
+.products {
+    padding: 2rem;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* صفحة اتصل بنا (Contact) */
+.contact {
+    padding: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.contact label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.contact input[type="text"],
+.contact input[type="email"],
+.contact textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact textarea {
+    resize: vertical; /* السماح بتغيير حجم النص عموديًا */
+}
+
+.contact input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.contact input[type="submit"]:hover {
+    background-color: #3e8e41;
+}
+
+/* التذييل (Footer) */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+/* تنسيقات الأجهزة الصغيرة (Responsive Design) */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

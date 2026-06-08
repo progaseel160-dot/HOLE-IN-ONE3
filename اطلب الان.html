@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اطلب الآن - مطعم الجولف</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        header {
+            background-color: #fff;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #4CAF50;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: #f0f0f0;
+        }
+
+        section {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+
+        .menu {
+            margin-bottom: 20px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .order-form {
+            margin-top: 20px;
+        }
+
+        .order-form label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+
+        .order-form input[type="text"],
+        .order-form input[type="email"],
+        .order-form textarea,
+        .order-form select {
+            width: 100%;
+            padding: 0.75rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .order-button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .order-button:hover {
+            background-color: #3e8e41;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px 0;
+            background-color: #fff;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">
+            <h1>HOLE IN ONE</h1>
+        </div>
+        <ul>
+            <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+            <li><a href="الفنادق.html">الفنادق</a></li>
+            <li><a href="المنتجعات.html">المنتجعات</a></li>
+            <li><a href="المطاعم .html">المطاعم</a></li> 
+            <li><a href="الملاعب.html">الملاعب</a></li>
+            <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+            <li><a href="المتجر.html">المتجر</a></li>
+            <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+            <li><a href="النوادي.html">النوادي</a></li>
+            <li><a href="احجز الان.html">احجز الان</a></li>
+            <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+        </ul>
+    </nav>
+</header>
+
+<section>
+    <h2>اطلب الآن من مطعم الجولف</h2>
+    <p>استمتع بتجربة طعام رائعة مع أطباقنا الشهية.</p>
+
+    <div class="menu">
+        <h3>قائمة الطعام</h3>
+        <div class="menu-item">
+            <span>سلطة خضار</span>
+            <span>15 دينار أردني</span>
+        </div>
+        <div class="menu-item">
+            <span>شوربة دجاج</span>
+            <span>20 دينار أردني</span>
+        </div>
+        <div class="menu-item">
+            <span>ستيك لحم</span>
+            <span>75 دينار أردني</span>
+        </div>
+        <div class="menu-item">
+            <span>مأكولات بحرية مشوية</span>
+            <span>90 دينار أردني</span>
+        </div>
+        <div class="menu-item">
+            <span>حلوى اليوم</span>
+            <span>25 دينار أردني</span>
+        </div>
+    </div>
+
+    <div class="order-form">
+        <h3>نموذج الطلب</h3>
+        <form id="orderForm" onsubmit="return handleSubmit(event)">
+            <label for="name">الاسم:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">البريد الإلكتروني:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">رقم الهاتف:</label>
+            <input type="text" id="phone" name="phone" required>
+
+            <label for="order-items">اختر الأطباق (يمكنك اختيار أكثر من طبق):</label>
+            <select id="order-items" name="order-items" multiple required>
+                <option value="سلطة خضار">سلطة خضار</option>
+                <option value="شوربة دجاج">شوربة دجاج</option>
+                <option value="ستيك لحم">ستيك لحم</option>
+                <option value="مأكولات بحرية مشوية">مأكولات بحرية مشوية</option>
+                <option value="حلوى اليوم">حلوى اليوم</option>
+            </select>
+
+            <label for="special-requests">طلبات خاصة:</label>
+            <textarea id="special-requests" name="special-requests" rows="4"></textarea>
+
+            <input type="submit" class="order-button" value="إرسال الطلب">
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 موقع الجولف. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script>
+    function handleSubmit(event) {
+        event.preventDefault(); // منع إعادة تحميل الصفحة
+        alert("تم إرسال طلبك بنجاح!");
+        document.getElementById("orderForm").reset(); // إعادة تعيين النموذج
+    }
+</script>
+
+</body>
+</html>

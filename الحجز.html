@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة الحجز</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            font-size: 16px; /* الحجم الافتراضي للنص */
+            transition: font-size 0.3s; /* تأثير سلس عند تغيير حجم الخط */
+        }
+
+        header {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .booking-section {
+            margin: 20px 0;
+            text-align: right;
+        }
+
+        .booking-section label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+
+        .booking-section select, .booking-section input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .submit-button {
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+
+        .submit-button:hover {
+            background-color: #45a049; /* Darker green on hover */
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .font-control {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .font-control button {
+            padding: 10px;
+            margin: 0 5px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .font-control button:hover {
+            background-color: #3e8e41;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="LOGO HOLE IN ONE.png" alt="شعار الموقع">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="الفنادق.html">الفنادق</a></li>
+                <li><a href="المنتجعات.html">المنتجعات</a></li>
+                <li><a href="المطاعم.html">المطاعم</a></li>
+                <li><a href="الملاعب.html">الملاعب</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+                <li><a href="النوادي.html"> النوادي</a></li>
+                <li><a href="احجز الان.html"> احجز الان</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="font-control">
+        <button onclick="changeFontSize(1)">تكبير</button>
+        <button onclick="changeFontSize(-1)">تصغير</button>
+    </div>
+
+    <h2>هل تود الحجز؟</h2>
+
+    <div class="booking-section">
+        <label for="booking-type">اختر نوع الحجز:</label>
+        <select id="booking-type">
+            <option value="hotel">حجز فندق</option>
+            <option value="resort">حجز منتجع</option>
+            <option value="restaurant">حجز مطعم</option>
+            <option value="golf-course">حجز ملعب جولف</option>
+            <option value="package">حجز حزمة</option>
+            <option value="club">حجز نادي</option>
+        </select>
+
+        <label for="number-of-people">عدد الأشخاص:</label>
+        <input type="number" id="number-of-people" min="1" value="1">
+
+        <button class="submit-button" onclick="submitBooking()">احجز الآن</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 موقع الجولف. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        function submitBooking() {
+            const bookingType = document.getElementById('booking-type').value;
+            const numberOfPeople = document.getElementById('number-of-people').value;
+
+            alert(`تم حجز ${numberOfPeople} شخص في ${bookingType}`);
+            // هنا يمكنك إضافة منطق الحجز الفعلي
+        }
+
+        // تغيير حجم الخط
+        let currentFontSize = 16; // الحجم الافتراضي للنص
+
+        function changeFontSize(change) {
+            currentFontSize += change; // تغيير حجم الخط
+            document.body.style.fontSize = currentFontSize + 'px'; // تطبيق الحجم الجديد
+        }
+    </script>
+</body>
+</html>

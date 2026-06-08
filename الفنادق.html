@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع الجولف - الفنادق</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            font-size: 16px; /* الحجم الافتراضي للنص */
+            transition: font-size 0.3s; /* تأثير سلس عند تغيير حجم الخط */
+        }
+
+        .hotel {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+            text-align: right; /* Align text to the right */
+        }
+
+        .hotel img {
+            max-width: 100%; /* Responsive image */
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .book-now {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+
+        .book-now:hover {
+            background-color: #45a049; /* Darker green on hover */
+        }
+
+        .font-control {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .font-control button {
+            padding: 10px;
+            margin: 0 5px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .font-control button:hover {
+            background-color: #3e8e41;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="LOGO HOLE IN ONE.png" alt="شعار الموقع">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="الفنادق.html">الفنادق</a></li>
+                <li><a href="المنتجعات.html">المنتجعات</a></li>
+                <li><a href="المطاعم .html">المطاعم</a></li> 
+                <li><a href="الملاعب.html">الملاعب</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+                <li><a href="النوادي.html">النوادي</a></li>
+                <li><a href="احجز الان.html">احجز الان</a></li>
+                <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="font-control">
+        <button onclick="changeFontSize(1)">تكبير</button>
+        <button onclick="changeFontSize(-1)">تصغير</button>
+    </div>
+
+    <section class="hotels">
+        <h2>الفنادق</h2>
+        <p>استمتع بإقامة مريحة في أفضل الفنادق القريبة من ملاعب الجولف.</p>
+
+        <div class="hotel">
+            <img src="الفندق.png" alt="فندق 1">
+            <h3>فندق الجولف الفاخر</h3>
+            <p>يقدم فندق الجولف الفاخر غرفًا مريحة مع إطلالة رائعة على الملعب.</p>
+            <h4>طريقة تقديم الطعام:</h4>
+            <p>يقدم الفندق بوفيه مفتوح مع مجموعة متنوعة من الأطباق المحلية والعالمية، بالإضافة إلى خدمة الغرف على مدار 24 ساعة.</p>
+            <h4>الأطعمة المقدمة:</h4>
+            <ul>
+                <li>سلطات طازجة</li>
+                <li>أطباق من المأكولات البحرية</li>
+                <li>أطباق اللحوم المشوية</li>
+                <li>حلويات متنوعة</li>
+            </ul>
+            <h4>أنواع الغرف:</h4>
+            <ul>
+                <li>غرفة لشخص واحد</li>
+                <li>غرفة لشخصين</li>
+                <li>غرف عائلية تتسع لغاية 4 أشخاص</li>
+            </ul>
+            <a href="الحجز.html" class="book-now">احجز الآن</a>
+        </div>
+
+        <div class="hotel">
+            <img src="فندق 2.png" alt="فندق 2">
+            <h3>منتجع الجولف الاستوائي</h3>
+            <p>يتميز المنتجع بأجواء استوائية رائعة مع مسابح خاصة وشواطئ خاصة.</p>
+            <h4>طريقة تقديم الطعام:</h4>
+            <p>يقدم المنتجع وجبات فاخرة في مطعمه المطل على البحر، مع إمكانية تناول الطعام في الهواء الطلق.</p>
+            <h4>الأطعمة المقدمة:</h4>
+            <ul>
+                <li>أطباق إيطالية</li>
+                <li>بيتزا وأطعمة سريعة</li>
+                <li>مشروبات استوائية</li>
+                <li>أطباق نباتية</li>
+            </ul>
+            <h4>أنواع الغرف:</h4>
+            <ul>
+                <li>غرفة لشخص واحد</li>
+                <li>غرفة لشخصين</li>
+                <li>أجنحة عائلية فاخرة</li>
+            </ul>
+            <a href="الحجز.html" class="book-now">احجز الآن</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 موقع HOLE IN ONE. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        let currentFontSize = 16; // الحجم الافتراضي للنص
+
+        function changeFontSize(change) {
+            currentFontSize += change; // تغيير حجم الخط
+            document.body.style.fontSize = currentFontSize + 'px'; // تطبيق الحجم الجديد
+        }
+    </script>
+</body>
+</html>

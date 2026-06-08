@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نوادي أخرى</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-size: 16px; /* الحجم الافتراضي للنص */
+            transition: font-size 0.3s; /* تأثير سلس عند تغيير حجم الخط */
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+        }
+        .club {
+            background: #fff;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .club img {
+            width: 200px; /* تحديد عرض ثابت لجميع الصور */
+            height: auto; /* الحفاظ على نسبة العرض إلى الارتفاع */
+            border-radius: 5px;
+        }
+        .price {
+            font-size: 1.2em;
+            color: #007a33;
+        }
+        .book-button {
+            display: inline-block;
+            background: #007a33;
+            color: #fff;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        .book-button:hover {
+            background: #005a29;
+        }
+        .font-control {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .font-control button {
+            padding: 10px;
+            margin: 0 5px;
+            background-color: #007a33;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .font-control button:hover {
+            background-color: #005a29;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="LOGO HOLE IN ONE.png" alt="شعار الموقع">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="الفنادق.html">الفنادق</a></li>
+                <li><a href="المنتجعات.html">المنتجعات</a></li>
+                <li><a href="المطاعم .html">المطاعم</a></li> 
+                <li><a href="الملاعب.html">الملاعب</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+                <li><a href="النوادي.html">النوادي</a></li>
+                <li><a href="احجز الان.html">احجز الان</a></li>
+                <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="font-control">
+        <button onclick="changeFontSize(1)">تكبير</button>
+        <button onclick="changeFontSize(-1)">تصغير</button>
+    </div>
+
+    <div class="container">
+        <div class="club">
+            <h2>نادي كرة القدم</h2>
+            <img src="كرة قدم.jpg" alt="نادي كرة القدم">
+            <p>نادي يقدم برامج تدريبية ومباريات تنافسية لعشاق كرة القدم.</p>
+            <div class="price">السعر: 100 JD</div>
+            <a href="احجز الان.html" class="book-button">احجز الآن</a>
+        </div>
+        <div class="club">
+            <h2>نادي التنس</h2>
+            <img src="تنس.jpg" alt="نادي التنس">
+            <p>نادي متخصص في رياضة التنس مع مدربين محترفين وملاعب متميزة.</p>
+            <div class="price">السعر: 150 JD</div>
+            <a href="احجز الان.html" class="book-button">احجز الآن</a>
+        </div>
+        <div class="club">
+            <h2>نادي اليوغا</h2>
+            <img src="اليوغا.jpg" alt="نادي اليوغا">
+            <p>نادي يركز على تحسين الصحة البدنية والعقلية من خلال دروس اليوغا.</p>
+            <div class="price">السعر: 60 JD</div>
+            <a href="احجز الان.html" class="book-button">احجز الآن</a>
+        </div>
+    </div>
+
+    <script>
+        let currentFontSize = 16; // الحجم الافتراضي للنص
+
+        function changeFontSize(change) {
+            currentFontSize += change; // تغيير حجم الخط
+            document.body.style.fontSize = currentFontSize + 'px'; // تطبيق الحجم الجديد
+        }
+    </script>
+</body>
+</html>

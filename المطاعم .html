@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع الجولف - المطاعم</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+            font-size: 16px; /* الحجم الافتراضي للنص */
+            transition: font-size 0.3s; /* تأثير سلس عند تغيير حجم الخط */
+        }
+
+        header {
+            background-color: #fff;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #4CAF50;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: #f0f0f0;
+        }
+
+        section.restaurants {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+
+        p {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .restaurants-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .restaurant {
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .restaurant:hover {
+            transform: scale(1.05);
+        }
+
+        .restaurant img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .order-button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .order-button:hover {
+            background-color: #3e8e41;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px 0;
+            background-color: #fff;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .font-control {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .font-control button {
+            padding: 10px;
+            margin: 0 5px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .font-control button:hover {
+            background-color: #3e8e41;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="الفنادق.html">الفنادق</a></li>
+                <li><a href="المنتجعات.html">المنتجعات</a></li>
+                <li><a href="المطاعم .html">المطاعم</a></li> 
+                <li><a href="الملاعب.html">الملاعب</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+                <li><a href="النوادي.html">النوادي</a></li>
+                <li><a href="احجز الان.html">احجز الان</a></li>
+                <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="font-control">
+        <button onclick="changeFontSize(1)">تكبير</button>
+        <button onclick="changeFontSize(-1)">تصغير</button>
+    </div>
+
+    <section class="restaurants">
+        <h2>المطاعم</h2>
+        <p>استمتع بأفضل الأطعمة في المطاعم القريبة من ملاعب الجولف.</p>
+        
+        <div class="restaurants-grid">
+            <div class="restaurant">
+                <img src="المطعم 1.png" alt="مطعم 1">
+                <h3>مطعم الجولف</h3>
+                <p>مطعم يقدم أطباقًا شهية ومشروبات منعشة. اجلس واستمتع بإطلالة رائعة على الملعب.</p>
+                <p>الهاتف: 0780226537</p>
+                <a href="اطلب الان.html" class="order-button">اطلب الان</a>
+            </div>
+            <div class="restaurant">
+                <img src="المطعم 2.png" alt="مطعم 2">
+                <h3>مطعم المأكولات البحرية</h3>
+                <p>تذوق أشهى المأكولات البحرية الطازجة في أجواء مريحة.</p>
+                <p>الهاتف: 0780226537</p>
+                <a href="اطلب الان.html" class="order-button">اطلب الان</a>
+            </div>
+            <div class="restaurant">
+                <img src="المطعم 3.png" alt="مطعم 3">
+                <h3>مطعم الشواء</h3>
+                <p>استمتع بأفضل أطباق الشواء على الفحم مع الأصدقاء والعائلة.</p>
+                <p>الهاتف: 0780226537</p>
+                <a href="اطلب الان.html" class="order-button">اطلب الان</a>
+            </div>
+            <div class="restaurant">
+                <img src="المطعم 4.png" alt="مطعم 4">
+                <h3>مطعم الأكلات العالمية</h3>
+                <p>استمتع بتجربة تذوق أطباق من مختلف مطابخ العالم.</p>
+                <p>الهاتف: 0780226537</p>
+                <a href="اطلب الان.html" class="order-button">اطلب الان</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 موقع الجولف. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        let currentFontSize = 16; // الحجم الافتراضي للنص
+
+        function changeFontSize(change) {
+            currentFontSize += change; // تغيير حجم الخط
+            document.body.style.fontSize = currentFontSize + 'px'; // تطبيق الحجم الجديد
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعرف على المزيد - نبذة عنا</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="LOGO HOLE IN ONE.png" alt="شعار الموقع">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="الفنادق.html">الفنادق</a></li>
+                <li><a href="المنتجعات.html">المنتجعات</a></li>
+                <li><a href="المطاعم .html">المطاعم</a></li> 
+                <li><a href="الملاعب.html">الملاعب</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+                <li><a href="النوادي.html">النوادي</a></li>
+                <li><a href="احجز الان.html">احجز الان</a></li>
+                <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="font-control">
+        <button onclick="changeFontSize(1)">تكبير</button>
+        <button onclick="changeFontSize(-1)">تصغير</button>
+    </div>
+
+    <main>
+        <section class="about">
+            <h2>مرحبًا بكم في موقع HOLE IN ONE</h2>
+            <p>يهدف موقع HOLE IN ONE إلى تقديم أفضل المعلومات والخدمات لعشاق رياضة الجولف. نحن نوفر معلومات عن الفنادق والمنتجعات والمطاعم القريبة من ملاعب الجولف.</p>
+            <p>سواء كنت محترفًا أو مبتدئًا، ستجد كل ما تحتاجه لتجربة جولف رائعة وممتعة.</p>
+        </section>
+
+        <section class="services">
+            <h2>خدماتنا</h2>
+            <ul>
+                <li>تقديم معلومات دقيقة عن ملاعب الجولف.</li>
+                <li>توصيات بأفضل الفنادق والمنتجعات.</li>
+                <li>مراجعات لأشهر المطاعم القريبة من الملاعب.</li>
+                <li>نصائح وتحليلات لتحسين مهاراتك في الجولف.</li>
+            </ul>
+        </section>
+
+        <section class="contact">
+            <h2>اتصل بنا</h2>
+            <p>إذا كان لديك أي استفسارات أو تحتاج إلى مزيد من المعلومات، لا تتردد في <a href="اتصل بنا.html">التواصل معنا</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 موقع جولف. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        let currentFontSize = 16; // الحجم الافتراضي للنص
+
+        function changeFontSize(change) {
+            currentFontSize += change; // تغيير حجم الخط
+            document.body.style.fontSize = currentFontSize + 'px'; // تطبيق الحجم الجديد
+        }
+    </script>
+</body>
+</html>

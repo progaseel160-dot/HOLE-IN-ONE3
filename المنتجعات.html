@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع الجولف - المنتجعات</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="LOGO HOLE IN ONE.png" alt="شعار الموقع">
+                <h1>HOLE IN ONE</h1>
+            </div>
+            <ul>
+                <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+                <li><a href="الفنادق.html">الفنادق</a></li>
+                <li><a href="المنتجعات.html">المنتجعات</a></li>
+                <li><a href="المطاعم .html">المطاعم</a></li> 
+                <li><a href="الملاعب.html">الملاعب</a></li>
+                <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+                <li><a href="المتجر.html">المتجر</a></li>
+                <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+                <li><a href="النوادي.html">النوادي</a></li>
+                <li><a href="احجز الان.html">احجز الان</a></li>
+                <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="font-control">
+        <button onclick="changeFontSize(1)">تكبير</button>
+        <button onclick="changeFontSize(-1)">تصغير</button>
+    </div>
+
+    <section class="resorts">
+        <h2>المنتجعات</h2>
+        <p>استمتع بإقامة رائعة في منتجعاتنا المميزة مع مجموعة من الفعاليات والمرافق الترفيهية.</p>
+
+        <div class="resort">
+            <img src="المنتجع 1.png" alt="منتجع 1">
+            <h3>منتجع الجولف الفاخر</h3>
+            <p>يقدم المنتجع تجربة فريدة مع مسابح متعددة وأجواء هادئة.</p>
+            <h4>المرافق:</h4>
+            <ul>
+                <li>مسابح داخلية وخارجية</li>
+                <li>سبا وعلاجات مريحة</li>
+                <li>ملاعب تنس وكرة سلة</li>
+            </ul>
+            <h4>الفعاليات:</h4>
+            <ul>
+                <li>حفلات الشواء الأسبوعية</li>
+                <li>عروض موسيقية حية</li>
+                <li>دروس رياضية متنوعة</li>
+            </ul>
+        </div>
+
+        <div class="resort">
+            <img src="منتجع الشاطئ.png" alt="منتجع 2">
+            <h3>منتجع الشاطئ</h3>
+            <p>استمتع بإطلالات خلابة على البحر مع مجموعة متنوعة من الأنشطة المائية.</p>
+            <h4>المرافق:</h4>
+            <ul>
+                <li>مسابح خاصة</li>
+                <li>مركز رياضي مجهز بالكامل</li>
+                <li>ملاعب جولف خاصة</li>
+            </ul>
+            <h4>الفعاليات:</h4>
+            <ul>
+                <li>رياضات مائية مثل التزلج على الماء</li>
+                <li>حفلات الشاطئ</li>
+                <li>دروس في اليوغا والرقص</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 موقع HOLE IN ONE. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        let currentFontSize = 16; // الحجم الافتراضي للنص
+
+        function changeFontSize(change) {
+            currentFontSize += change; // تغيير حجم الخط
+            document.body.style.fontSize = currentFontSize + 'px'; // تطبيق الحجم الجديد
+        }
+    </script>
+</body>
+</html>

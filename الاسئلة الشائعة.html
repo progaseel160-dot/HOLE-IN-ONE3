@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسئلة الشائعة</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+            margin: 0;
+        }
+        nav {
+            background-color: rgb(255, 255, 255); /* لون شريط التنقل إلى الأبيض */
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* ظل */
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo img {
+            height: 50px; /* حجم الشعار */
+            margin-right: 10px;
+        }
+        .logo h1 {
+            color: #4CAF50; /* لون النص إلى الأخضر */
+            font-size: 24px;
+            margin: 0;
+        }
+        #nav-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+        #nav-links li {
+            margin-left: 20px;
+        }
+        #nav-links a {
+            color: #4CAF50; /* لون الروابط إلى الأخضر */
+            text-decoration: none;
+            font-weight: bold;
+        }
+        #nav-links a:hover {
+            text-decoration: underline;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .faq-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #fff; /* خلفية بيضاء */
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        .faq-item {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #48b416;
+            padding: 10px 0;
+        }
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        .faq-question {
+            cursor: pointer;
+            color: #4CAF50;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .faq-question:hover {
+            color: #3e8e41; /* تغيير اللون عند التحويم */
+        }
+        .faq-answer {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-left: 3px solid #4CAF50;
+        }
+
+        /* استجابة للأجهزة الصغيرة */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column; /* تغيير اتجاه القائمة */
+            }
+            #nav-links {
+                flex-direction: column; /* قائمة عمودية */
+                align-items: center; /* توسيط العناصر */
+            }
+            #nav-links li {
+                margin: 5px 0; /* تعديل المسافة */
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <img src="LOGO HOLE IN ONE.png" alt="شعار الموقع">
+        <h1>HOLE IN ONE</h1>
+    </div>
+    <ul id="nav-links">
+        <li><a href="الصفحة الرئيسية 2.html">الصفحة الرئيسية</a></li>
+        <li><a href="الفنادق.html">الفنادق</a></li>
+        <li><a href="المنتجعات.html">المنتجعات</a></li>
+        <li><a href="المطاعم.html">المطاعم</a></li> 
+        <li><a href="الملاعب.html">الملاعب</a></li>
+        <li><a href="اتصل بنا.html">اتصل بنا</a></li>
+        <li><a href="المتجر.html">المتجر</a></li>
+        <li><a href="الحزم والعروض.html">الحزم والعروض</a></li>
+        <li><a href="النوادي.html">النوادي</a></li>
+        <li><a href="احجز الان.html">احجز الان</a></li>
+        <li><a href="الاسئلة الشائعة.html">الاسئلة الشائعة</a></li>
+    </ul>
+</nav>
+
+<h1>الأسئلة الشائعة</h1>
+
+<div class="faq-container">
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">ما هي سياسة الإرجاع؟</div>
+        <div class="faq-answer">يمكنك إرجاع المنتجات خلال 30 يومًا من تاريخ الشراء.</div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">كيف يمكنني تتبع طلبي؟</div>
+        <div class="faq-answer">ستتلقى رسالة بريد إلكتروني تحتوي على معلومات التتبع بمجرد شحن طلبك.</div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">هل يمكنني تغيير عنوان الشحن بعد الطلب؟</div>
+        <div class="faq-answer">نعم، يمكنك تغيير عنوان الشحن إذا لم يتم شحن الطلب بعد.</div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">ما طرق الدفع المقبولة؟</div>
+        <div class="faq-answer">نقبل بطاقات الائتمان والدفع الإلكتروني.</div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">هل يوجد لديكم تأجير عربيات جولف مجانية؟</div>
+        <div class="faq-answer">نعم، يتوفر تأجير عربيات جولف مجانية لتسهيل التنقل للمستخدمين.</div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">أين موقعكم؟</div>
+        <div class="faq-answer">يتوفر خريطة الموقع في صفحة "احجز الآن".</div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleAnswer(this)">هل دائمًا يتواجد عروض على الفنادق والمطاعم؟</div>
+        <div class="faq-answer">نعم، يتوفر خصومات ولكن لأيام قليلة. تابعوا صفحتنا على فيسبوك وإنستقرام ليتم وصولكم إلى جميع العروض التي يتم نشرها.</div>
+    </div>
+</div>
+
+<script>
+    function toggleAnswer(element) {
+        const answer = element.nextElementSibling;
+        answer.style.display = (answer.style.display === "block") ? "none" : "block";
+    }
+</script>
+
+</body>
+</html>
